@@ -1,0 +1,54 @@
+// node_config.h.example -- Reference template for the Edge Node Configurator.
+//
+// Copy this file to node_config.h and uncomment/edit values as needed.
+// When node_config.h is absent, main.cpp uses built-in defaults (backward compatible).
+// The configurator (edge-node/tools/configurator/) generates this file automatically.
+#pragma once
+
+#include "secrets.h"
+
+// --- Node Identity ---
+// #define NODE_ID                          1
+// #define DEPLOY_MODE                      0
+
+// --- LoRa RF ---
+// #define CFG_LORA_FREQ                    868100000UL
+// #define CFG_TX_POWER                     14
+// #define CFG_SF                           12
+// #define CFG_BW                           0
+// #define CFG_CR                           1
+// #define CFG_PREAMBLE_LEN                 8
+// #define CFG_CRC_ON                       1
+// #define CFG_IQ_INVERTED                  0
+// #define CFG_TX_TIMEOUT_MS                3000UL
+// #define CFG_ENABLE_LORA                  1
+
+// --- Scheduling / Timing ---
+// #define CFG_BURST_COUNT                  3
+// #define CFG_BURST_GAP_MS                 500UL
+// #define CFG_BURST_MIN_GAP_MS             1200UL
+// #define CFG_NTP_RETRY_MS                 300000UL
+// #define CFG_NTP_RESYNC_MS                86400000UL
+// #define CFG_DEBUG_LOG_MS                 2000UL
+// #define CFG_FIELD_TX_INTERVAL_S          28800UL
+// #define CFG_FIELD_NODE_STAGGER_S         120UL
+
+// --- Sensor Calibration ---
+// #define CFG_ADC_VREF                     3.3f
+// #define CFG_VBAT_FINE_TRIM               1.0431f
+// #define CFG_VBAT_CAL_INPUT_V             12.00f
+// #define CFG_VBAT_CAL_ADC_V               2.080f
+// #define CFG_ADC_SAMPLES                  32
+// #define CFG_ADC_DISCARD_SAMPLES          4
+// #define CFG_SM_GMC_INTERCEPT             114.608f
+// #define CFG_SM_GMC_SLOPE                 -43.252f
+// #define CFG_SM_FINE_TRIM                 0.9941f
+
+// --- Hardware Pins ---
+// #define CFG_PIN_SOIL_TEMP                4
+// #define CFG_PIN_SOIL_MOISTURE            7
+// #define CFG_PIN_BATTERY                  2
+// #define CFG_PIN_SENSOR_POWER             47
+// #define CFG_PIN_I2C_SCL                  42
+// #define CFG_PIN_I2C_SDA                  41
+// #define CFG_SENSOR_POWER_WARMUP_MS       500UL

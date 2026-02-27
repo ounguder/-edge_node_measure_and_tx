@@ -1,0 +1,7 @@
+# Secrets — never commit WiFi credentials
+src/secrets.h
+src/node_config.h
+
+# PlatformIO build artifacts
+.pio/
+.vscode/
